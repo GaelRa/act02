@@ -1,0 +1,29 @@
+{
+   "_comment": "Dualidad",
+  "name": "dualidad", 
+    "_comment1": "nombre corto debajo del icono",
+  "short_name": "dua",
+   "_comment2": "archivo que abre el juego",
+  "start_url": "index.html",
+    "_comment3": "sin barras de navegador",
+  "display": "fullscreen",
+    "_comment4": "color de fondo al iniciar",
+  "background_color": "#000000",
+    "_comment5": "color del sistema",
+  "theme_color": "#000000",
+    "_comment6": "orientación del juego",
+  "orientation": "landscape",
+  
+  "icons": [
+    {
+      "src": "dual.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "duo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
